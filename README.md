@@ -1,6 +1,6 @@
 # Hi, I'm Mustafa Ayverdi 👋
 
-**AI Automation Developer** · AI booking chatbots, n8n workflows and web apps for small businesses
+**AI Automation Developer** · AI booking chatbots, n8n workflows and web apps for small businesses  
 Associate student in Artificial Intelligence Operations at Marmara University · Istanbul, Turkey
 
 [![Website](https://img.shields.io/badge/Website-mustafaayverdi.com-111?style=flat&logo=googlechrome&logoColor=white)](https://mustafaayverdi.com)
@@ -33,10 +33,10 @@ Most client work lives in private repositories; the projects above are the ones 
 
 ## Tools I use
 
-**Automation & AI:** n8n · OpenAI and Claude APIs · prompt and workflow design · WhatsApp integrations
-**Backend:** Node.js · TypeScript · Fastify / Express · REST APIs · PostgreSQL · Prisma / Drizzle
-**Frontend:** HTML · CSS · JavaScript · responsive design · WordPress
-**DevOps:** Linux · Docker / Compose · Traefik · Nginx · GitHub Actions
+**Automation & AI:** n8n · OpenAI and Claude APIs · prompt and workflow design · WhatsApp integrations  
+**Backend:** Node.js · TypeScript · Fastify / Express · REST APIs · PostgreSQL · Prisma / Drizzle  
+**Frontend:** HTML · CSS · JavaScript · responsive design · WordPress  
+**DevOps:** Linux · Docker / Compose · Traefik · Nginx · GitHub Actions  
 **Other:** Python · Electron
 
 ## How I work
