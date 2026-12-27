@@ -29,10 +29,10 @@ Both are live; their source code is private.
 
 ## Open source and demos
 
-| [Notepelago](https://github.com/locko6634-mustafa/notepelago) | [QR Menu](https://github.com/locko6634-mustafa/qr-menu-demo) |
-|---|---|
-| [![Notepelago: notes as houses on a group of islands](https://raw.githubusercontent.com/locko6634-mustafa/notepelago/main/docs/media/map.webp)](https://github.com/locko6634-mustafa/notepelago) | [![QR Menu: three phone screens with cafe and restaurant menus](https://raw.githubusercontent.com/locko6634-mustafa/qr-menu-demo/main/docs/screenshots/overview.jpg)](https://github.com/locko6634-mustafa/qr-menu-demo) |
-| Desktop app that shows a folder of Markdown notes as islands and lets you read and edit them there. Every note keeps its place. [Try it in the browser](https://mustafaayverdi.com/notepelago/). Electron, three.js, CodeMirror. | Mobile-first, bilingual menu for cafes and restaurants, driven by one JSON per business. Vanilla JS. |
+| [Notepelago](https://github.com/locko6634-mustafa/notepelago) | [Knockpit](https://github.com/locko6634-mustafa/knockpit) | [QR Menu](https://github.com/locko6634-mustafa/qr-menu-demo) |
+|---|---|---|
+| [![Notepelago: notes as houses on a group of islands](https://raw.githubusercontent.com/locko6634-mustafa/notepelago/main/docs/media/map.webp)](https://github.com/locko6634-mustafa/notepelago) | [![Knockpit: a pixel-art spaceship where every chat is a crew member](https://raw.githubusercontent.com/locko6634-mustafa/knockpit/main/docs/img/deck.png)](https://github.com/locko6634-mustafa/knockpit) | [![QR Menu: three phone screens with cafe and restaurant menus](https://raw.githubusercontent.com/locko6634-mustafa/qr-menu-demo/main/docs/screenshots/overview.jpg)](https://github.com/locko6634-mustafa/qr-menu-demo) |
+| Desktop app that shows a folder of Markdown notes as islands and lets you read and edit them there. Every note keeps its place. [Try it in the browser](https://mustafaayverdi.com/notepelago/). Electron, three.js, CodeMirror. | Shows what every Claude Code chat on your computer is doing and which one is waiting for you. [Try it in the browser](https://mustafaayverdi.com/knockpit/). Python standard library, vanilla JS. | Mobile-first, bilingual menu for cafes and restaurants, driven by one JSON per business. Vanilla JS. |
 
 Client work lives in private repositories. You can see finished sites with screenshots at [mustafaayverdi.com](https://mustafaayverdi.com/#projeler).
 
