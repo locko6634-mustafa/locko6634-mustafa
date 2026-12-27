@@ -29,10 +29,10 @@ Both are live; their source code is private.
 
 ## Open source and demos
 
-| [Ajan İzleyici](https://github.com/locko6634-mustafa/ajan-izleyici) | [QR Menu](https://github.com/locko6634-mustafa/qr-menu-demo) |
-|---|---|
-| [![Ajan İzleyici: live dashboard of AI coding agents](https://raw.githubusercontent.com/locko6634-mustafa/ajan-izleyici/main/docs/screenshots/panel.png)](https://github.com/locko6634-mustafa/ajan-izleyici) | [![QR Menu: three phone screens with cafe and restaurant menus](https://raw.githubusercontent.com/locko6634-mustafa/qr-menu-demo/main/docs/screenshots/overview.jpg)](https://github.com/locko6634-mustafa/qr-menu-demo) |
-| Local dashboard that shows AI coding sub-agents live while they run. Python standard library, three.js. | Mobile-first, bilingual menu for cafes and restaurants, driven by one JSON per business. Vanilla JS. |
+| [QR Menu](https://github.com/locko6634-mustafa/qr-menu-demo) |
+|---|
+| [![QR Menu: three phone screens with cafe and restaurant menus](https://raw.githubusercontent.com/locko6634-mustafa/qr-menu-demo/main/docs/screenshots/overview.jpg)](https://github.com/locko6634-mustafa/qr-menu-demo) |
+| Mobile-first, bilingual menu for cafes and restaurants, driven by one JSON per business. Vanilla JS. |
 
 Client work lives in private repositories. You can see finished sites with screenshots at [mustafaayverdi.com](https://mustafaayverdi.com/#projeler).
 
